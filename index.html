@@ -1,0 +1,1651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N_TR RANA VAI PREMIUM PROTECTOR 999% - DRAGON VS TIGER</title>
+    <style>
+        :root {
+            --bg-dark: #050609;
+            --card-bg: rgba(16, 20, 32, 0.78);
+            --inner-box: rgba(8, 10, 17, 0.85);
+            --text-primary: #ffffff;
+            --text-secondary: #a4b2c9;
+
+            --dragon-cyan: #00f2fe;
+            --tiger-pink: #ff007f;
+            --tie-green: #00ff88;
+            --gold: #ffd700;
+            --gold-bright: #fff08a;
+            --gold-glow: rgba(255, 215, 0, 0.35);
+
+            --auth-avatar-url: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23ffd700'/><stop offset='100%25' stop-color='%2300f2fe'/></linearGradient></defs><rect width='200' height='200' fill='%23101524'/><circle cx='100' cy='76' r='34' fill='url(%23g)'/><path d='M36 176c6-34 32-54 64-54s58 20 64 54' fill='url(%23g)'/></svg>");
+            --dashboard-bg-url: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='700' viewBox='0 0 400 700'><rect width='400' height='700' fill='%2306080f'/><circle cx='200' cy='260' r='115' fill='none' stroke='%23ffd700' stroke-opacity='0.28' stroke-width='5'/><circle cx='200' cy='260' r='106' fill='none' stroke='%2300ff88' stroke-opacity='0.24' stroke-width='4'/><text x='200' y='430' text-anchor='middle' fill='%2300ff88' fill-opacity='0.22' font-family='sans-serif' font-weight='900' font-size='26'>DRAGON VS TIGER</text></svg>");
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        body {
+            background:
+                radial-gradient(circle at 50% 0%, rgba(255, 215, 0, 0.14) 0%, transparent 45%),
+                radial-gradient(circle at center, #14192b 0%, #050609 100%);
+            color: var(--text-primary);
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .dashboard-bg-layer {
+            position: fixed;
+            inset: 0;
+            background-image: var(--dashboard-bg-url);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            opacity: 0.34;
+            filter: saturate(1.15) contrast(1.06);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .dashboard-bg-scrim {
+            position: fixed;
+            inset: 0;
+            background: linear-gradient(
+                180deg,
+                rgba(5, 6, 9, 0.72) 0%,
+                rgba(7, 10, 18, 0.58) 45%,
+                rgba(5, 6, 9, 0.82) 100%
+            );
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .boot-overlay {
+            position: fixed;
+            inset: 0;
+            background: radial-gradient(circle at center, #121626 0%, #040508 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 10000;
+            padding: 20px;
+            transition: opacity 0.35s ease;
+        }
+
+        .boot-card {
+            width: 100%;
+            max-width: 340px;
+            background: linear-gradient(155deg, rgba(24, 29, 46, 0.96), rgba(9, 11, 19, 0.98));
+            border: 1px solid rgba(255, 215, 0, 0.45);
+            border-radius: 20px;
+            padding: 24px 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.95), 0 0 35px var(--gold-glow);
+            text-align: left;
+        }
+
+        .boot-badge {
+            display: inline-block;
+            font-size: 9px;
+            font-weight: 900;
+            letter-spacing: 1.2px;
+            color: var(--gold);
+            background: rgba(255, 215, 0, 0.12);
+            border: 1px solid rgba(255, 215, 0, 0.35);
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+        }
+
+        .boot-title {
+            font-size: 16px;
+            font-weight: 900;
+            letter-spacing: 0.8px;
+            background: linear-gradient(to right, #ffffff, var(--gold-bright), var(--gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 12px;
+        }
+
+        .code-stream-box {
+            background: #05070c;
+            border: 1px solid rgba(0, 242, 254, 0.22);
+            border-radius: 12px;
+            padding: 12px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 10px;
+            line-height: 1.55;
+            color: #7dd3fc;
+            min-height: 92px;
+            margin-bottom: 14px;
+            overflow: hidden;
+            box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.85);
+        }
+
+        .boot-progress-track {
+            width: 100%;
+            height: 7px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 999px;
+            overflow: hidden;
+            margin-bottom: 8px;
+        }
+
+        .boot-progress-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, var(--dragon-cyan), var(--gold), var(--gold-bright));
+            border-radius: 999px;
+            box-shadow: 0 0 14px var(--gold-glow);
+            transition: width 0.05s linear;
+        }
+
+        .boot-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 10px;
+            font-weight: 800;
+            color: var(--text-secondary);
+            letter-spacing: 0.6px;
+        }
+
+        .login-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(5, 6, 9, 0.96);
+            backdrop-filter: blur(16px);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            padding: 20px;
+        }
+
+        .login-box {
+            background: linear-gradient(155deg, rgba(26, 31, 48, 0.96), rgba(10, 12, 20, 0.99));
+            padding: 28px 24px;
+            border-radius: 22px;
+            border: 1px solid rgba(255, 215, 0, 0.5);
+            width: 100%;
+            max-width: 344px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.95), 0 0 38px var(--gold-glow);
+            position: relative;
+        }
+
+        .auth-photo-avatar {
+            width: 78px;
+            height: 78px;
+            margin: 0 auto 12px;
+            border-radius: 20px;
+            background-image: var(--auth-avatar-url);
+            background-size: cover;
+            background-position: center top;
+            border: 2px solid var(--gold);
+            box-shadow: 0 0 24px rgba(255, 215, 0, 0.4), 0 8px 20px rgba(0, 0, 0, 0.75);
+        }
+
+        .login-box h2 {
+            background: linear-gradient(to right, var(--gold), var(--gold-bright), var(--gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 5px;
+            font-size: 16px;
+            font-weight: 900;
+            letter-spacing: 0.8px;
+            line-height: 1.3;
+        }
+
+        .login-box p {
+            font-size: 10px;
+            color: var(--text-secondary);
+            margin-bottom: 18px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .input-group {
+            position: relative;
+            margin-bottom: 12px;
+            text-align: left;
+        }
+
+        .input-tag {
+            display: block;
+            font-size: 9px;
+            font-weight: 800;
+            color: var(--gold);
+            letter-spacing: 0.9px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .login-box input {
+            width: 100%;
+            padding: 12px 14px;
+            background: #06080d;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: #fff;
+            border-radius: 11px;
+            outline: none;
+            font-size: 13px;
+            transition: all 0.25s ease;
+        }
+
+        .login-box input:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 14px var(--gold-glow);
+        }
+
+        .login-box button {
+            width: 100%;
+            padding: 13px;
+            margin-top: 4px;
+            background: linear-gradient(135deg, #ffe259, #ffa751);
+            border: none;
+            color: #090a0f;
+            font-weight: 900;
+            border-radius: 11px;
+            cursor: pointer;
+            font-size: 13px;
+            letter-spacing: 1px;
+            box-shadow: 0 6px 24px rgba(255, 215, 0, 0.45);
+            transition: transform 0.15s ease;
+        }
+
+        .login-box button:active {
+            transform: scale(0.97);
+        }
+
+        .error-msg {
+            color: var(--tiger-pink);
+            font-size: 11px;
+            margin-top: 10px;
+            display: none;
+            font-weight: 800;
+        }
+
+        .post-auth-loader {
+            display: none;
+            margin-top: 14px;
+            padding: 14px;
+            border-radius: 14px;
+            background: rgba(7, 9, 16, 0.95);
+            border: 1px solid rgba(255, 215, 0, 0.45);
+            text-align: center;
+        }
+
+        .counter-readout {
+            font-size: 16px;
+            font-weight: 900;
+            color: var(--gold);
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            text-shadow: 0 0 14px rgba(255, 215, 0, 0.45);
+        }
+
+        .mini-bar-track {
+            width: 100%;
+            height: 7px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 999px;
+            overflow: hidden;
+        }
+
+        .mini-bar-fill {
+            height: 100%;
+            width: 1%;
+            background: linear-gradient(90deg, #00ff88, var(--gold), var(--dragon-cyan));
+            border-radius: 999px;
+            transition: width 0.03s linear;
+        }
+
+        .app-container {
+            width: 100%;
+            max-width: 440px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .header-section {
+            text-align: center;
+            margin-bottom: 2px;
+        }
+
+        .main-title {
+            font-size: 16px;
+            font-weight: 900;
+            letter-spacing: 0.8px;
+            line-height: 1.3;
+            background: linear-gradient(90deg, #ffffff 0%, var(--gold) 50%, var(--gold-bright) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 2px 10px rgba(255, 215, 0, 0.25));
+        }
+
+        .mode-pill {
+            display: inline-block;
+            margin-top: 5px;
+            padding: 3px 12px;
+            border-radius: 999px;
+            font-size: 10px;
+            font-weight: 900;
+            letter-spacing: 1.2px;
+            color: #090a0f;
+            background: linear-gradient(90deg, var(--dragon-cyan), var(--gold), var(--tiger-pink));
+            box-shadow: 0 0 14px rgba(255, 215, 0, 0.35);
+        }
+
+        .sub-title {
+            font-size: 10px;
+            color: var(--text-secondary);
+            margin-top: 5px;
+            letter-spacing: 1.2px;
+            font-weight: 700;
+        }
+
+        .engine-status-bar {
+            margin-top: 10px;
+            background: linear-gradient(145deg, rgba(28, 33, 52, 0.86), rgba(11, 14, 23, 0.9));
+            border: 1px solid rgba(255, 215, 0, 0.45);
+            color: var(--gold);
+            padding: 10px 12px;
+            border-radius: 12px;
+            font-size: 11px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+            transition: all 0.4s ease;
+            backdrop-filter: blur(8px);
+        }
+
+        .card-box {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            padding: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+        }
+
+        .card-label {
+            font-size: 10px;
+            color: var(--text-secondary);
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+        }
+
+        .prediction-card {
+            text-align: center;
+            padding: 26px 16px;
+            background:
+                radial-gradient(circle at top, rgba(255, 215, 0, 0.1), transparent 65%),
+                linear-gradient(150deg, rgba(25, 30, 48, 0.82), rgba(11, 13, 22, 0.88));
+            border: 1.5px solid rgba(255, 215, 0, 0.38);
+            box-shadow: 0 14px 40px rgba(0, 0, 0, 0.75), 0 0 28px rgba(0, 242, 254, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+            border-radius: 18px;
+            backdrop-filter: blur(10px);
+        }
+
+        .pred-text {
+            font-size: 30px;
+            font-weight: 900;
+            color: var(--dragon-cyan);
+            margin: 10px 0;
+            letter-spacing: 1.5px;
+            text-shadow: 0 0 22px rgba(0, 242, 254, 0.65);
+        }
+
+        .pattern-text {
+            font-size: 11px;
+            color: var(--gold);
+            font-weight: 800;
+            letter-spacing: 0.9px;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.35);
+        }
+
+        .hold-status-tag {
+            margin-top: 10px;
+            display: inline-block;
+            background: rgba(255, 0, 127, 0.18);
+            border: 1px solid rgba(255, 0, 127, 0.75);
+            color: #ff5ca8;
+            padding: 5px 12px;
+            border-radius: 8px;
+            font-size: 10px;
+            font-weight: 900;
+            letter-spacing: 0.8px;
+            box-shadow: 0 0 14px rgba(255, 0, 127, 0.25);
+        }
+
+        .perf-grid {
+            display: flex;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .perf-item {
+            flex: 1;
+            background: var(--inner-box);
+            padding: 11px 4px;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.6);
+        }
+
+        .perf-title {
+            display: block;
+            font-size: 8px;
+            color: var(--text-secondary);
+            font-weight: 800;
+            margin-bottom: 4px;
+            letter-spacing: 0.6px;
+        }
+
+        .perf-val {
+            font-size: 15px;
+            font-weight: 900;
+        }
+
+        .perf-val.win {
+            color: #00ff88;
+            text-shadow: 0 0 10px rgba(0, 255, 136, 0.35);
+        }
+
+        .perf-val.loss {
+            color: var(--tiger-pink);
+            text-shadow: 0 0 10px rgba(255, 0, 127, 0.35);
+        }
+
+        .perf-val.rate {
+            color: var(--gold);
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+
+        .btn-input {
+            flex: 1;
+            padding: 15px 0;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 900;
+            letter-spacing: 0.8px;
+            color: #fff;
+            cursor: pointer;
+            transition: transform 0.12s ease, filter 0.15s ease;
+        }
+
+        .btn-input:active {
+            transform: scale(0.96);
+            filter: brightness(1.1);
+        }
+
+        .btn-dragon {
+            background: linear-gradient(135deg, #00e5ff, #0072ff);
+            box-shadow: 0 6px 20px rgba(0, 180, 255, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+        }
+
+        .btn-tiger {
+            background: linear-gradient(135deg, #ff2e63, #b8003c);
+            box-shadow: 0 6px 20px rgba(255, 46, 99, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+        }
+
+        .btn-tie {
+            background: linear-gradient(135deg, #00ff88, #00b862);
+            color: #06110b;
+            box-shadow: 0 6px 20px rgba(0, 255, 136, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+        }
+
+        .btn-sub {
+            width: 100%;
+            padding: 10px;
+            border-radius: 10px;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 0.6px;
+            cursor: pointer;
+            margin-top: 6px;
+            transition: transform 0.12s ease, background 0.2s ease;
+        }
+
+        .btn-sub:active {
+            transform: scale(0.98);
+        }
+
+        .btn-undo {
+            background: rgba(34, 39, 58, 0.9);
+            color: var(--text-primary);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .btn-reset {
+            background: rgba(255, 46, 99, 0.08);
+            color: #ff5c8a;
+            border: 1px solid rgba(255, 46, 99, 0.35);
+        }
+
+        .count-grid {
+            display: flex;
+            gap: 8px;
+        }
+
+        .count-item {
+            flex: 1;
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 12px;
+            padding: 11px 4px;
+            text-align: center;
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.5);
+        }
+
+        .count-title {
+            display: block;
+            font-size: 9px;
+            color: var(--text-secondary);
+            margin-bottom: 4px;
+            font-weight: 800;
+            letter-spacing: 0.4px;
+        }
+
+        .count-val {
+            font-size: 11px;
+            font-weight: 900;
+        }
+
+        .d-color {
+            color: var(--dragon-cyan);
+        }
+
+        .t-color {
+            color: var(--tiger-pink);
+        }
+
+        .x-color {
+            color: var(--tie-green);
+        }
+
+        .road-header-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .scan-live-tag {
+            font-size: 9px;
+            font-weight: 900;
+            color: var(--gold);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            letter-spacing: 0.8px;
+        }
+
+        .radar-dot {
+            width: 7px;
+            height: 7px;
+            background-color: var(--gold);
+            border-radius: 50%;
+            box-shadow: 0 0 10px var(--gold);
+            animation: radarBlink 1.2s infinite ease-in-out;
+        }
+
+        @keyframes radarBlink {
+            0%, 100% { opacity: 0.3; transform: scale(0.8); }
+            50% { opacity: 1; transform: scale(1.3); }
+        }
+
+        .big-road-wrapper {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 215, 0, 0.25);
+        }
+
+        .scanner-line {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(180deg, transparent, var(--gold), transparent);
+            box-shadow: 0 0 16px var(--gold), 0 0 28px var(--gold);
+            z-index: 10;
+            pointer-events: none;
+            animation: scanMove 2.5s infinite linear;
+        }
+
+        @keyframes scanMove {
+            0% { left: 0%; opacity: 0.2; }
+            50% { opacity: 1; }
+            100% { left: 100%; opacity: 0.2; }
+        }
+
+        .big-road-container {
+            display: flex;
+            gap: 6px;
+            height: 145px;
+            background: var(--inner-box);
+            padding: 10px;
+            overflow-x: auto;
+            overflow-y: hidden;
+            scroll-behavior: smooth;
+            box-shadow: inset 0 0 24px rgba(0, 0, 0, 0.85);
+        }
+
+        .road-col {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            flex-shrink: 0;
+        }
+
+        .road-cell {
+            width: 22px;
+            height: 22px;
+            border-radius: 6px;
+            border: 1px solid transparent;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-size: 8px;
+            font-weight: 900;
+            flex-shrink: 0;
+            position: relative;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+        }
+
+        .road-cell .wl-tag {
+            font-size: 6px;
+            font-weight: 900;
+            line-height: 1;
+            margin-bottom: -1px;
+        }
+
+        .road-cell.win-cell .wl-tag {
+            color: #00ff88;
+        }
+
+        .road-cell.loss-cell .wl-tag {
+            color: #ff2e63;
+        }
+
+        .road-cell.d {
+            border-color: var(--dragon-cyan);
+            color: var(--dragon-cyan);
+            background: rgba(0, 180, 216, 0.22);
+        }
+
+        .road-cell.t {
+            border-color: var(--tiger-pink);
+            color: var(--tiger-pink);
+            background: rgba(255, 46, 99, 0.22);
+        }
+
+        .road-cell.x {
+            border-color: var(--tie-green);
+            color: var(--tie-green);
+            background: rgba(0, 230, 118, 0.22);
+        }
+
+        .recent-history-list {
+            display: flex;
+            gap: 8px;
+            overflow-x: auto;
+            overflow-y: hidden;
+            padding-bottom: 4px;
+            scroll-behavior: smooth;
+        }
+
+        .history-circle {
+            width: 27px;
+            height: 27px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            font-weight: 900;
+            color: #fff;
+            flex-shrink: 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
+        }
+
+        .history-circle.d {
+            background: var(--dragon-cyan);
+            color: #000;
+        }
+
+        .history-circle.t {
+            background: var(--tiger-pink);
+        }
+
+        .history-circle.x {
+            background: var(--tie-green);
+            color: #000;
+        }
+
+        .voice-row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            font-size: 11px;
+            color: var(--text-secondary);
+            margin-top: 6px;
+            font-weight: 700;
+            letter-spacing: 0.4px;
+        }
+
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 38px;
+            height: 20px;
+        }
+
+        .switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #22273a;
+            transition: .3s;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 14px;
+            width: 14px;
+            left: 2px;
+            bottom: 2px;
+            background-color: white;
+            transition: .3s;
+            border-radius: 50%;
+        }
+
+        input:checked + .slider {
+            background: linear-gradient(135deg, #ffe259, #ffa751);
+        }
+
+        input:checked + .slider:before {
+            transform: translateX(18px);
+            background-color: #090a0f;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="dashboardBgLayer" class="dashboard-bg-layer"></div>
+    <div class="dashboard-bg-scrim"></div>
+
+    <!-- 1. 3-Second Premium Code Boot Screen -->
+    <div id="bootOverlay" class="boot-overlay">
+        <div class="boot-card">
+            <span class="boot-badge">CORE COMPILER • 3.0s</span>
+            <div class="boot-title">N_TR RANA VAI PREMIUM PROTECTOR 999%</div>
+            <div id="codeStreamBox" class="code-stream-box"></div>
+            <div class="boot-progress-track">
+                <div id="bootProgressFill" class="boot-progress-fill"></div>
+            </div>
+            <div class="boot-meta">
+                <span id="bootStageLabel">LOADING DRAGON VS TIGER...</span>
+                <span id="bootPercentLabel">0%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Unique Name & Password Screen -->
+    <div id="loginOverlay" class="login-overlay">
+        <div class="login-box" id="loginCardBox">
+            <div id="authPhotoAvatar" class="auth-photo-avatar" title="Operator Avatar"></div>
+            <h2>N_TR RANA VAI PREMIUM PROTECTOR 999%</h2>
+            <p>DRAGON VS TIGER • SECURITY GATEWAY</p>
+
+            <div id="authFormFields">
+                <div class="input-group">
+                    <label class="input-tag" for="nameInput">OPERATOR IDENTITY</label>
+                    <input type="text" id="nameInput" placeholder="Enter Your Name (e.g. Mahin)" autocomplete="off">
+                </div>
+                <div class="input-group">
+                    <label class="input-tag" for="passInput">SECURITY KEY</label>
+                    <input type="password" id="passInput" placeholder="Enter Access Password">
+                </div>
+                <button id="unlockBtn" onclick="verifyPassword()">VERIFY &amp; LAUNCH</button>
+                <div id="errorMsg" class="error-msg">Invalid Name or Password!</div>
+            </div>
+
+            <!-- 3. 3-Second Loding 1/100% Sequence After Auth -->
+            <div id="postAuthLoader" class="post-auth-loader">
+                <div id="counterReadout" class="counter-readout">Loding 1/100%</div>
+                <div class="mini-bar-track">
+                    <div id="miniBarFill" class="mini-bar-fill"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="app-container">
+        <div class="header-section">
+            <div class="main-title">N_TR RANA VAI PREMIUM PROTECTOR 999%</div>
+            <div class="mode-pill">DRAGON VS TIGER</div>
+            <div id="greetingSub" class="sub-title">WELCOME, MAHIN BOSS</div>
+            <div id="engineStatusBadge" class="engine-status-bar">⚡ ENGINE: GATHERING DATA (0/10)</div>
+        </div>
+
+        <div class="prediction-card">
+            <div class="card-label">NEXT PREDICTED OUTCOME (DRAGON VS TIGER)</div>
+            <div id="predOutput" class="pred-text">AWAITING 10 INPUTS...</div>
+            <div id="patternNameLabel" class="pattern-text">PATTERN: WAITING FOR DATA</div>
+            <div id="holdStatusLabel" class="hold-status-tag" style="display: none;"></div>
+        </div>
+
+        <div class="card-box">
+            <div class="card-label">PREDICTION PERFORMANCE (WIN / LOSS)</div>
+            <div class="perf-grid">
+                <div class="perf-item">
+                    <span class="perf-title">TOTAL WINS</span>
+                    <span id="winCount" class="perf-val win">0</span>
+                </div>
+                <div class="perf-item">
+                    <span class="perf-title">TOTAL LOSSES</span>
+                    <span id="lossCount" class="perf-val loss">0</span>
+                </div>
+                <div class="perf-item">
+                    <span class="perf-title">WIN RATE</span>
+                    <span id="winRate" class="perf-val rate">0%</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-box">
+            <div class="card-label" style="margin-bottom: 10px;">RECORD ACTUAL OUTCOME</div>
+            <div class="action-buttons">
+                <button class="btn-input btn-dragon" onclick="recordOutcome('D')">DRAGON (D)</button>
+                <button class="btn-input btn-tiger" onclick="recordOutcome('T')">TIGER (T)</button>
+                <button class="btn-input btn-tie" onclick="recordOutcome('X')">TIE</button>
+            </div>
+            <button class="btn-sub btn-undo" onclick="undoLast()">Undo Last Entry</button>
+            <button class="btn-sub btn-reset" onclick="resetAll()">Reset All</button>
+        </div>
+
+        <div class="count-grid">
+            <div class="count-item">
+                <span class="count-title">Dragon (D)</span>
+                <span id="countD" class="count-val d-color">0 (0%)</span>
+            </div>
+            <div class="count-item">
+                <span class="count-title">Tiger (T)</span>
+                <span id="countT" class="count-val t-color">0 (0%)</span>
+            </div>
+            <div class="count-item">
+                <span class="count-title">Tie</span>
+                <span id="countX" class="count-val x-color">0 (0%)</span>
+            </div>
+        </div>
+
+        <div class="card-box">
+            <div class="road-header-row">
+                <div class="card-label">DRAGON VS TIGER TREND MATRIX</div>
+                <div class="scan-live-tag"><span class="radar-dot"></span> LIVE SCANNING</div>
+            </div>
+            <div class="big-road-wrapper">
+                <div class="scanner-line"></div>
+                <div id="bigRoadGrid" class="big-road-container"></div>
+            </div>
+        </div>
+
+        <div class="card-box">
+            <div class="card-label" style="margin-bottom: 8px;">RECENT HISTORY</div>
+            <div id="recentHistoryList" class="recent-history-list"></div>
+        </div>
+
+        <div class="voice-row">
+            <label class="switch">
+                <input type="checkbox" id="voiceToggle" checked>
+                <span class="slider"></span>
+            </label>
+            <span>Ultra Classic AI Voice Assistant</span>
+        </div>
+    </div>
+
+    <script>
+        const AUTH_AVATAR_SRC = "";
+        const DASHBOARD_BG_SRC = "";
+
+        function applyCustomMediaSources() {
+            if (AUTH_AVATAR_SRC && AUTH_AVATAR_SRC.trim() !== "") {
+                document.documentElement.style.setProperty("--auth-avatar-url", `url("${AUTH_AVATAR_SRC.trim()}")`);
+            }
+            if (DASHBOARD_BG_SRC && DASHBOARD_BG_SRC.trim() !== "") {
+                document.documentElement.style.setProperty("--dashboard-bg-url", `url("${DASHBOARD_BG_SRC.trim()}")`);
+            }
+        }
+
+        /*
+         * আউটকাম কোড:
+         * 'D' = DRAGON
+         * 'T' = TIGER
+         * 'X' = TIE
+         */
+        let gameHistory = [];
+        let wins = 0;
+        let losses = 0;
+        let winStreak = 0;
+
+        /*
+         * HOLD সিস্টেম:
+         * - টানা ২টি লস হলে ২টি HOLD হবে, আর নতুন করে বাড়বে না।
+         * - WIN হলে রিসেট হবে।
+         */
+        let holdCountRemaining = 0;
+        let consecutiveLossCount = 0;
+
+        let activeContinueRule = null;
+        let lastPrediction = null;
+        let currentUserName = "Mahin";
+        let isAuthenticating = false;
+
+        let countD = 0, countT = 0, countX = 0;
+
+        // ৩০টি লজিক (D = Dragon, T = Tiger)
+        const PATTERN_RULES = [
+            // ৫. ZIG ZAG - চলমান থাকবে
+            { pattern: "DTDTDTDT", result: "D", name: "ZIG ZAG", isContinue: true, mode: "zigzag", baseConf: 93 },
+            { pattern: "TDTDTDTD", result: "T", name: "ZIG ZAG", isContinue: true, mode: "zigzag", baseConf: 93 },
+
+            // ৩. DOUBLE DRAGON - চলমান থাকবে
+            { pattern: "TTTTDDDD", result: "D", name: "DOUBLE DRAGON", isContinue: true, mode: "streak", baseConf: 94 },
+            { pattern: "DDDDTTTT", result: "T", name: "DOUBLE DRAGON", isContinue: true, mode: "streak", baseConf: 94 },
+
+            // ২৮. Long Kong
+            { pattern: "DDDDDTTT", result: "T", name: "LONG KONG", isContinue: false, baseConf: 91 },
+            { pattern: "TTTTTDDD", result: "D", name: "LONG KONG", isContinue: false, baseConf: 91 },
+
+            // ২. LONG DRAGON - চলমান থাকবে
+            { pattern: "DDDDDDD", result: "D", name: "LONG DRAGON", isContinue: true, mode: "streak", baseConf: 95 },
+            { pattern: "TTTTTTT", result: "T", name: "LONG DRAGON", isContinue: true, mode: "streak", baseConf: 95 },
+
+            // ২৭. Long Said Follow
+            { pattern: "DDDDDTT", result: "T", name: "LONG SAID FOLLOW | FUCK DAS", isContinue: false, baseConf: 90 },
+            { pattern: "TTTTTDD", result: "D", name: "LONG SAID FOLLOW | FUCK DAS", isContinue: false, baseConf: 90 },
+
+            // ৩০. Trex Fix
+            { pattern: "DDDDTTT", result: "T", name: "TREX FIX", isContinue: false, baseConf: 89 },
+            { pattern: "TTTTDDD", result: "D", name: "TREX FIX", isContinue: false, baseConf: 89 },
+
+            // ১৭. DRAGON CUT
+            { pattern: "TTTTTD", result: "D", name: "DRAGON CUT", isContinue: false, baseConf: 91 },
+            { pattern: "DDDDDT", result: "T", name: "DRAGON CUT", isContinue: false, baseConf: 91 },
+
+            // ২৪. BLACK ROT
+            { pattern: "DTDTTT", result: "T", name: "BLACK ROT | HADCLIK", isContinue: false, baseConf: 89 },
+            { pattern: "TDTDDD", result: "D", name: "BLACK ROT | HADCLIK", isContinue: false, baseConf: 89 },
+
+            // ১৫. STAIRCASE
+            { pattern: "DTTDDD", result: "T", name: "STAIRCASE", isContinue: false, baseConf: 88 },
+            { pattern: "TDDTTT", result: "D", name: "STAIRCASE", isContinue: false, baseConf: 88 },
+
+            // ১. 3X DRAGON & ১৩. 3-3 PATTERN - চলমান থাকবে
+            { pattern: "DDDTTT", result: "D", name: "3X DRAGON / 3-3 PATTERN", isContinue: true, seq: ["D", "D", "D", "T", "T", "T"], baseConf: 92 },
+            { pattern: "TTTDDD", result: "T", name: "3X DRAGON / 3-3 PATTERN", isContinue: true, seq: ["T", "T", "T", "D", "D", "D"], baseConf: 92 },
+
+            // ২৯. Good Hep
+            { pattern: "DDDDTT", result: "T", name: "GOOD HEP", isContinue: false, baseConf: 88 },
+            { pattern: "TTTTDD", result: "D", name: "GOOD HEP", isContinue: false, baseConf: 88 },
+
+            // ২১. FACK NO
+            { pattern: "TTDTT", result: "T", name: "FACK NO | REPEATING BLOCK", isContinue: false, baseConf: 87 },
+            { pattern: "DDTDD", result: "D", name: "FACK NO | REPEATING BLOCK", isContinue: false, baseConf: 87 },
+
+            // ২৩. BLACK DOK
+            { pattern: "DTDTT", result: "T", name: "BLACK DOK | BODCLIK", isContinue: false, baseConf: 87 },
+            { pattern: "TDTDD", result: "D", name: "BLACK DOK | BODCLIK", isContinue: false, baseConf: 87 },
+
+            // ১১. 3-2 PATTERN - চলমান থাকবে
+            { pattern: "DDDTT", result: "D", name: "3-2 PATTERN", isContinue: true, seq: ["D", "D", "D", "T", "T"], baseConf: 89 },
+            { pattern: "TTTDD", result: "T", name: "3-2 PATTERN", isContinue: true, seq: ["T", "T", "T", "D", "D"], baseConf: 89 },
+
+            // ১২. 2-3 PATTERN - চলমান থাকবে
+            { pattern: "DDTTT", result: "D", name: "2-3 PATTERN", isContinue: true, seq: ["D", "D", "T", "T", "T"], baseConf: 89 },
+            { pattern: "TTDDD", result: "T", name: "2-3 PATTERN", isContinue: true, seq: ["T", "T", "D", "D", "D"], baseConf: 89 },
+
+            // ১৪. 4 CUT
+            { pattern: "DDDDT", result: "T", name: "4 CUT", isContinue: false, baseConf: 88 },
+            { pattern: "TTTTD", result: "D", name: "4 CUT", isContinue: false, baseConf: 88 },
+
+            // ২৬. JEX PR
+            { pattern: "TDTTT", result: "T", name: "JEX PR | HADUPP", isContinue: false, baseConf: 87 },
+            { pattern: "DTDDD", result: "D", name: "JEX PR | HADUPP", isContinue: false, baseConf: 87 },
+
+            // ২২. FACK YES
+            { pattern: "TTDT", result: "T", name: "FACK YES | VARIABLE BLOCK", isContinue: false, baseConf: 86 },
+            { pattern: "DDTD", result: "D", name: "FACK YES | VARIABLE BLOCK", isContinue: false, baseConf: 86 },
+
+            // ২৫. JEX PT
+            { pattern: "TDTT", result: "T", name: "JEX PT | HADLOT", isContinue: false, baseConf: 86 },
+            { pattern: "DTDD", result: "D", name: "JEX PT | HADLOT", isContinue: false, baseConf: 86 },
+
+            // ২০. STRONG STREAK FOLLOW - চলমান থাকবে
+            { pattern: "DDDD", result: "D", name: "STRONG STREAK FOLLOW", isContinue: true, mode: "streak", baseConf: 90 },
+            { pattern: "TTTT", result: "T", name: "STRONG STREAK FOLLOW", isContinue: true, mode: "streak", baseConf: 90 },
+
+            // ৬. DOUBLE / 2-2 - চলমান থাকবে
+            { pattern: "DDTT", result: "D", name: "DOUBLE / 2-2", isContinue: true, seq: ["D", "D", "T", "T"], baseConf: 88 },
+            { pattern: "TTDD", result: "T", name: "DOUBLE / 2-2", isContinue: true, seq: ["T", "T", "D", "D"], baseConf: 88 },
+
+            // ৯. 3-1 PATTERN - চলমান থাকবে
+            { pattern: "DDDT", result: "D", name: "3-1 PATTERN", isContinue: true, seq: ["D", "D", "D", "T"], baseConf: 87 },
+            { pattern: "TTTD", result: "T", name: "3-1 PATTERN", isContinue: true, seq: ["T", "T", "T", "D"], baseConf: 87 },
+
+            // ১০. 1-3 PATTERN - চলমান থাকবে
+            { pattern: "DTTT", result: "D", name: "1-3 PATTERN", isContinue: true, seq: ["D", "T", "T", "T"], baseConf: 87 },
+            { pattern: "TDDD", result: "T", name: "1-3 PATTERN", isContinue: true, seq: ["T", "D", "D", "D"], baseConf: 87 },
+
+            // ১৮. TIE MIX (D T X -> D, T D X -> T)
+            { pattern: "DTX", result: "D", name: "TIE MIX", includeTie: true, isContinue: false, baseConf: 85 },
+            { pattern: "TDX", result: "T", name: "TIE MIX", includeTie: true, isContinue: false, baseConf: 85 },
+
+            // ১৯. FOLLOW THE SHOE - চলমান থাকবে
+            { pattern: "TTT", result: "T", name: "FOLLOW THE SHOE", isContinue: true, mode: "streak", baseConf: 86 },
+            { pattern: "DDD", result: "D", name: "FOLLOW THE SHOE", isContinue: true, mode: "streak", baseConf: 86 },
+
+            // ৪. PING PONG - চলমান থাকবে
+            { pattern: "TDT", result: "D", name: "PING PONG", isContinue: true, mode: "zigzag", baseConf: 87 },
+            { pattern: "DTD", result: "T", name: "PING PONG", isContinue: true, mode: "zigzag", baseConf: 87 },
+
+            // ৭. 2-1 PATTERN - চলমান থাকবে
+            { pattern: "DDT", result: "D", name: "2-1 PATTERN", isContinue: true, seq: ["D", "D", "T"], baseConf: 86 },
+            { pattern: "TTD", result: "T", name: "2-1 PATTERN", isContinue: true, seq: ["T", "T", "D"], baseConf: 86 },
+
+            // ৮. 1-2 PATTERN & ১৬. 1-1-2 PATTERN - চলমান থাকবে
+            { pattern: "DTT", result: "D", name: "1-2 / 1-1-2 PATTERN", isContinue: true, seq: ["D", "T", "T"], baseConf: 86 },
+            { pattern: "TDD", result: "T", name: "1-2 / 1-1-2 PATTERN", isContinue: true, seq: ["T", "D", "D"], baseConf: 86 }
+        ];
+
+        function runInitialCodeBoot() {
+            const duration = 3000;
+            const startTime = performance.now();
+            const bootOverlay = document.getElementById("bootOverlay");
+            const loginOverlay = document.getElementById("loginOverlay");
+            const codeBox = document.getElementById("codeStreamBox");
+            const fillBar = document.getElementById("bootProgressFill");
+            const percentLabel = document.getElementById("bootPercentLabel");
+            const stageLabel = document.getElementById("bootStageLabel");
+
+            const codeSnippets = [
+                "> mount dragon_vs_tiger.999%",
+                "> bind hold_rule(2_loss -> 2_hold)",
+                "> sync 30_dt_patterns()",
+                "> init dynamic_confidence(82..95%)",
+                "> load voice.ultra_classic()"
+            ];
+
+            function tick(now) {
+                const elapsed = now - startTime;
+                const progress = Math.min(1, elapsed / duration);
+                const pct = Math.round(progress * 100);
+
+                fillBar.style.width = pct + "%";
+                percentLabel.innerText = pct + "%";
+
+                const visibleLinesCount = Math.min(
+                    codeSnippets.length,
+                    Math.max(1, Math.floor(progress * codeSnippets.length) + 1)
+                );
+                codeBox.innerText = codeSnippets.slice(0, visibleLinesCount).join("\n");
+
+                if (progress < 0.4) {
+                    stageLabel.innerText = "COMPILING DRAGON VS TIGER...";
+                } else if (progress < 0.8) {
+                    stageLabel.innerText = "CALIBRATING HOLD ENGINE...";
+                } else {
+                    stageLabel.innerText = "OPENING AUTH GATEWAY...";
+                }
+
+                if (progress < 1) {
+                    requestAnimationFrame(tick);
+                } else {
+                    bootOverlay.style.opacity = "0";
+                    setTimeout(() => {
+                        bootOverlay.style.display = "none";
+                        loginOverlay.style.display = "flex";
+                    }, 300);
+                }
+            }
+
+            requestAnimationFrame(tick);
+        }
+
+        function getTodayPassword() {
+            let now = new Date();
+            let dayIndex = now.getDay();
+
+            const weeklyPasswords = {
+                0: "X9#kP",
+                1: "Mz$4v",
+                2: "Q8!wR",
+                3: "J2n&L",
+                4: "T5y@S",
+                5: "B7c^F",
+                6: "Z3d*H"
+            };
+
+            return weeklyPasswords[dayIndex];
+        }
+
+        function verifyPassword() {
+            if (isAuthenticating) return;
+
+            let name = document.getElementById("nameInput").value.trim();
+            let pass = document.getElementById("passInput").value.trim();
+            let errorMsg = document.getElementById("errorMsg");
+
+            let todayValidPassword = getTodayPassword();
+            let masterPassword = "Ntrmahin@000";
+
+            if (name !== "" && (pass === todayValidPassword || pass === masterPassword)) {
+                errorMsg.style.display = "none";
+                currentUserName = name;
+                isAuthenticating = true;
+                startThreeSecondCounterLoader();
+            } else {
+                errorMsg.style.display = "block";
+            }
+        }
+
+        function startThreeSecondCounterLoader() {
+            const duration = 3000;
+            const startTime = performance.now();
+            const formFields = document.getElementById("authFormFields");
+            const loaderBox = document.getElementById("postAuthLoader");
+            const counterText = document.getElementById("counterReadout");
+            const miniBarFill = document.getElementById("miniBarFill");
+            const loginOverlay = document.getElementById("loginOverlay");
+
+            formFields.style.display = "none";
+            loaderBox.style.display = "block";
+            counterText.innerText = "Loding 1/100%";
+            miniBarFill.style.width = "1%";
+
+            function updateCounter(now) {
+                const elapsed = now - startTime;
+                const progress = Math.min(1, elapsed / duration);
+                const step = Math.min(100, Math.max(1, Math.floor(progress * 99) + 1));
+
+                counterText.innerText = `Loding ${step}/100%`;
+                miniBarFill.style.width = step + "%";
+
+                if (progress < 1) {
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    counterText.innerText = "Loding 100/100%";
+                    miniBarFill.style.width = "100%";
+
+                    setTimeout(() => {
+                        loginOverlay.style.display = "none";
+                        document.getElementById("greetingSub").innerText = "WELCOME, " + currentUserName.toUpperCase() + " BOSS";
+                        speakText("Dragon versus Tiger unlocked. Welcome, " + currentUserName + " Boss.");
+                        calculatePrediction();
+                    }, 180);
+                }
+            }
+
+            requestAnimationFrame(updateCounter);
+        }
+
+        function computeDynamicConfidence(baseConf, last10NonTie) {
+            let totalGames = wins + losses;
+            let liveWinRate = totalGames > 0 ? (wins / totalGames) * 100 : 65;
+
+            let conf = baseConf;
+
+            if (totalGames > 0) {
+                if (liveWinRate >= 75) {
+                    conf += 4;
+                } else if (liveWinRate >= 60) {
+                    conf += 2;
+                } else if (liveWinRate < 45) {
+                    conf -= 4;
+                } else if (liveWinRate < 55) {
+                    conf -= 2;
+                }
+            }
+
+            if (winStreak >= 3) {
+                conf += 3;
+            } else if (winStreak === 2) {
+                conf += 2;
+            } else if (winStreak === 1) {
+                conf += 1;
+            }
+
+            let dIn10 = last10NonTie.filter(x => x === 'D').length;
+            let imbalance = Math.abs(dIn10 - 5);
+            if (imbalance >= 3) {
+                conf += 1;
+            }
+
+            return Math.max(82, Math.min(95, Math.round(conf)));
+        }
+
+        function recordOutcome(actualResult) {
+            let nonTieHistory = gameHistory.filter(x => x.result !== 'X');
+            let voiceResultAnnouncement = "";
+            let currentStatus = null;
+
+            if (holdCountRemaining > 0 && actualResult !== 'X') {
+                // HOLD চলাকালীন নন-টাই হ্যান্ড কমবে, নতুন করে আর HOLD বাড়বে না
+                holdCountRemaining--;
+                lastPrediction = null;
+                activeContinueRule = null;
+
+                if (holdCountRemaining === 0) {
+                    consecutiveLossCount = 0;
+                    voiceResultAnnouncement = `Hold finished, ${currentUserName} Boss. Ready for next signal. `;
+                } else {
+                    voiceResultAnnouncement = `Hold active. ${holdCountRemaining} hand remaining. `;
+                }
+            } else if (lastPrediction && actualResult !== 'X' && nonTieHistory.length >= 10) {
+                if (actualResult === lastPrediction) {
+                    wins++;
+                    winStreak++;
+                    currentStatus = 'W';
+                    consecutiveLossCount = 0;
+                    holdCountRemaining = 0;
+                    voiceResultAnnouncement = `Win recorded. Well done, ${currentUserName} Boss. `;
+
+                    if (activeContinueRule) {
+                        if (activeContinueRule.mode === "streak") {
+                            activeContinueRule.nextTarget = actualResult;
+                        } else if (activeContinueRule.mode === "zigzag") {
+                            activeContinueRule.nextTarget = actualResult === 'D' ? 'T' : 'D';
+                        } else if (activeContinueRule.seq) {
+                            activeContinueRule.stepIndex = (activeContinueRule.stepIndex + 1) % activeContinueRule.seq.length;
+                            activeContinueRule.nextTarget = activeContinueRule.seq[activeContinueRule.stepIndex];
+                        }
+                    }
+                } else {
+                    losses++;
+                    winStreak = 0;
+                    currentStatus = 'L';
+                    consecutiveLossCount++;
+
+                    if (consecutiveLossCount >= 2) {
+                        holdCountRemaining = 2;
+                        consecutiveLossCount = 0;
+                        voiceResultAnnouncement = `Two consecutive losses, ${currentUserName} Boss. Two holds active. `;
+                    } else {
+                        holdCountRemaining = 0;
+                        voiceResultAnnouncement = `Loss recorded, ${currentUserName} Boss. `;
+                    }
+
+                    lastPrediction = null;
+                    activeContinueRule = null;
+                }
+                updatePerformanceUI();
+            }
+
+            gameHistory.push({ result: actualResult, status: currentStatus });
+
+            if (actualResult === 'D') countD++;
+            if (actualResult === 'T') countT++;
+            if (actualResult === 'X') countX++;
+
+            updateCounts();
+            renderRecentHistory();
+            renderBigRoad();
+            calculatePrediction(voiceResultAnnouncement);
+        }
+
+        function undoLast() {
+            if (gameHistory.length > 0) {
+                let lastItem = gameHistory.pop();
+                if (lastItem.result === 'D') countD--;
+                if (lastItem.result === 'T') countT--;
+                if (lastItem.result === 'X') countX--;
+
+                activeContinueRule = null;
+                lastPrediction = null;
+                updateCounts();
+                renderRecentHistory();
+                renderBigRoad();
+                calculatePrediction();
+            }
+        }
+
+        function resetAll() {
+            gameHistory = [];
+            wins = 0;
+            losses = 0;
+            winStreak = 0;
+            holdCountRemaining = 0;
+            consecutiveLossCount = 0;
+            activeContinueRule = null;
+            countD = 0;
+            countT = 0;
+            countX = 0;
+            lastPrediction = null;
+
+            document.getElementById("winCount").innerText = "0";
+            document.getElementById("lossCount").innerText = "0";
+            document.getElementById("winRate").innerText = "0%";
+            document.getElementById("holdStatusLabel").style.display = "none";
+
+            document.getElementById("predOutput").innerText = "AWAITING 10 INPUTS...";
+            document.getElementById("patternNameLabel").innerText = "PATTERN: WAITING FOR DATA";
+
+            updateCounts();
+            renderRecentHistory();
+            renderBigRoad();
+            calculatePrediction();
+        }
+
+        function updateCounts() {
+            let total = gameHistory.length;
+            let dRate = total > 0 ? Math.round((countD / total) * 100) : 0;
+            let tRate = total > 0 ? Math.round((countT / total) * 100) : 0;
+            let xRate = total > 0 ? Math.round((countX / total) * 100) : 0;
+
+            document.getElementById("countD").innerText = `${countD} (${dRate}%)`;
+            document.getElementById("countT").innerText = `${countT} (${tRate}%)`;
+            document.getElementById("countX").innerText = `${countX} (${xRate}%)`;
+        }
+
+        function updatePerformanceUI() {
+            let totalGames = wins + losses;
+            let winRate = totalGames > 0 ? Math.round((wins / totalGames) * 100) : 0;
+
+            document.getElementById("winCount").innerText = wins;
+            document.getElementById("lossCount").innerText = losses;
+            document.getElementById("winRate").innerText = winRate + "%";
+        }
+
+        function calculatePrediction(prefixVoiceText = "") {
+            let statusBadge = document.getElementById("engineStatusBadge");
+            let holdElem = document.getElementById("holdStatusLabel");
+            let nonTieHistory = gameHistory.filter(x => x.result !== 'X').map(x => x.result);
+
+            if (nonTieHistory.length < 10) {
+                statusBadge.innerText = `⚡ ENGINE: GATHERING DATA (${nonTieHistory.length}/10)`;
+                statusBadge.style.color = "var(--gold)";
+                statusBadge.style.borderColor = "rgba(255, 215, 0, 0.45)";
+                statusBadge.style.background = "linear-gradient(145deg, rgba(28, 33, 52, 0.86), rgba(11, 14, 23, 0.9))";
+
+                document.getElementById("predOutput").innerText = "AWAITING 10 INPUTS...";
+                document.getElementById("predOutput").style.color = "var(--dragon-cyan)";
+                document.getElementById("patternNameLabel").innerText = `Need ${10 - nonTieHistory.length} more inputs...`;
+                holdElem.style.display = "none";
+                return;
+            }
+
+            if (holdCountRemaining > 0) {
+                statusBadge.innerText = `🛡️ ENGINE: HOLD MODE (${holdCountRemaining}/2 LEFT)`;
+                statusBadge.style.color = "#ff5ca8";
+                statusBadge.style.borderColor = "rgba(255, 0, 127, 0.65)";
+                statusBadge.style.background = "linear-gradient(145deg, rgba(48, 18, 34, 0.92), rgba(24, 9, 17, 0.95))";
+
+                let predElem = document.getElementById("predOutput");
+                predElem.innerText = "HOLD / SKIP";
+                predElem.style.color = "var(--gold)";
+
+                document.getElementById("patternNameLabel").innerText = `2-LOSS HOLD ACTIVE: SKIP ${holdCountRemaining} HAND(S)`;
+
+                holdElem.style.display = "inline-block";
+                holdElem.innerText = `🛡️ HOLD ACTIVE: ${holdCountRemaining} OF 2 LEFT`;
+
+                lastPrediction = null;
+                activeContinueRule = null;
+
+                if (document.getElementById("voiceToggle").checked && prefixVoiceText !== "") {
+                    speakText(`${prefixVoiceText} Please hold.`);
+                }
+                return;
+            }
+
+            holdElem.style.display = "none";
+            statusBadge.innerText = `⚡ ENGINE: DRAGON VS TIGER ANALYZER`;
+            statusBadge.style.color = "var(--gold)";
+            statusBadge.style.borderColor = "rgba(255, 215, 0, 0.6)";
+            statusBadge.style.background = "linear-gradient(145deg, rgba(44, 38, 18, 0.9), rgba(22, 19, 9, 0.94))";
+
+            let last10NonTie = nonTieHistory.slice(-10);
+            let last10NonTieStr = last10NonTie.join("");
+            let last10FullStr = gameHistory.slice(-10).map(x => x.result).join("");
+
+            let predictedResult = "";
+            let patternName = "";
+            let selectedBaseConf = 85;
+
+            if (activeContinueRule) {
+                predictedResult = activeContinueRule.nextTarget;
+                patternName = `${activeContinueRule.name} (চলমান)`;
+                selectedBaseConf = activeContinueRule.baseConf || 88;
+            } else {
+                let sortedRules = [...PATTERN_RULES].sort((a, b) => b.pattern.length - a.pattern.length);
+                let matchedRule = null;
+
+                for (let rule of sortedRules) {
+                    if (rule.includeTie) {
+                        if (last10FullStr.endsWith(rule.pattern)) {
+                            matchedRule = rule;
+                            break;
+                        }
+                    } else {
+                        if (last10NonTieStr.endsWith(rule.pattern)) {
+                            matchedRule = rule;
+                            break;
+                        }
+                    }
+                }
+
+                if (matchedRule) {
+                    patternName = matchedRule.isContinue ? `${matchedRule.name} (চলমান)` : matchedRule.name;
+                    selectedBaseConf = matchedRule.baseConf || 87;
+
+                    if (matchedRule.isContinue) {
+                        activeContinueRule = {
+                            name: matchedRule.name,
+                            mode: matchedRule.mode || null,
+                            seq: matchedRule.seq || null,
+                            stepIndex: 0,
+                            nextTarget: matchedRule.result,
+                            baseConf: selectedBaseConf
+                        };
+                        predictedResult = activeContinueRule.nextTarget;
+                    } else {
+                        predictedResult = matchedRule.result;
+                    }
+                } else {
+                    let dCount10 = last10NonTie.filter(x => x === 'D').length;
+                    let tCount10 = last10NonTie.filter(x => x === 'T').length;
+                    let last = last10NonTie[last10NonTie.length - 1];
+
+                    if (Math.abs(dCount10 - tCount10) >= 4) {
+                        predictedResult = dCount10 > tCount10 ? 'D' : 'T';
+                        selectedBaseConf = 86;
+                    } else {
+                        predictedResult = last === 'D' ? 'T' : 'D';
+                        selectedBaseConf = 83;
+                    }
+                    patternName = "LAST-10 DYNAMIC TREND";
+                }
+            }
+
+            if (predictedResult !== "") {
+                lastPrediction = predictedResult;
+
+                let dynamicPercent = computeDynamicConfidence(selectedBaseConf, last10NonTie);
+                let outputText = predictedResult === "D" ? "DRAGON" : "TIGER";
+                let outputColor = predictedResult === "D" ? "var(--dragon-cyan)" : "var(--tiger-pink)";
+
+                let predElem = document.getElementById("predOutput");
+                predElem.innerText = `${outputText} (${dynamicPercent}%)`;
+                predElem.style.color = outputColor;
+
+                document.getElementById("patternNameLabel").innerText = `PATTERN: ${patternName}`;
+
+                if (document.getElementById("voiceToggle").checked) {
+                    let fullSpeechText = `${prefixVoiceText}${currentUserName} Boss. Next signal is... ${outputText}.`;
+                    speakText(fullSpeechText);
+                }
+            }
+        }
+
+        function renderRecentHistory() {
+            let container = document.getElementById("recentHistoryList");
+            container.innerHTML = "";
+            gameHistory.forEach(item => {
+                let circle = document.createElement("div");
+                circle.className = `history-circle ${item.result.toLowerCase()}`;
+                circle.innerText = item.result === 'X' ? 'TIE' : item.result;
+                if (item.result === 'X') {
+                    circle.style.fontSize = "8px";
+                }
+                container.appendChild(circle);
+            });
+
+            container.scrollLeft = container.scrollWidth;
+        }
+
+        function renderBigRoad() {
+            let container = document.getElementById("bigRoadGrid");
+            container.innerHTML = "";
+
+            let columns = [];
+            let currentCol = [];
+            let lastResult = null;
+
+            gameHistory.forEach(item => {
+                let result = item.result;
+                let status = item.status;
+
+                if (result === 'X') {
+                    if (currentCol.length > 0) {
+                        let lastObj = currentCol[currentCol.length - 1];
+                        lastObj.tieCount = (lastObj.tieCount || 0) + 1;
+                    }
+                    return;
+                }
+
+                if (lastResult === null || result === lastResult) {
+                    if (currentCol.length < 5) {
+                        currentCol.push({ res: result, status: status });
+                    } else {
+                        columns.push(currentCol);
+                        currentCol = [{ res: result, status: status }];
+                    }
+                } else {
+                    if (currentCol.length > 0) columns.push(currentCol);
+                    currentCol = [{ res: result, status: status }];
+                }
+                lastResult = result;
+            });
+
+            if (currentCol.length > 0) columns.push(currentCol);
+
+            columns.forEach(col => {
+                let colElem = document.createElement("div");
+                colElem.className = "road-col";
+                col.forEach(cellObj => {
+                    let cellElem = document.createElement("div");
+                    let mainRes = cellObj.res;
+                    let status = cellObj.status;
+
+                    cellElem.className = `road-cell ${mainRes.toLowerCase()}`;
+
+                    if (status) {
+                        if (status === 'W') {
+                            cellElem.classList.add('win-cell');
+                            cellElem.innerHTML = `<span class="wl-tag">W</span><span>${mainRes}</span>`;
+                        } else if (status === 'L') {
+                            cellElem.classList.add('loss-cell');
+                            cellElem.innerHTML = `<span class="wl-tag">L</span><span>${mainRes}</span>`;
+                        }
+                    } else {
+                        cellElem.innerText = mainRes;
+                    }
+
+                    colElem.appendChild(cellElem);
+                });
+                container.appendChild(colElem);
+            });
+
+            container.scrollLeft = container.scrollWidth;
+        }
+
+        // Ultra Classic AI Voice Assistant
+        function speakText(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                let cleanText = text
+                    .replace(/\s+/g, ' ')
+                    .replace(/\.\.\./g, ', ')
+                    .trim();
+
+                let utterance = new SpeechSynthesisUtterance(cleanText);
+
+                utterance.rate = 0.78;
+                utterance.pitch = 0.90;
+                utterance.volume = 1.0;
+
+                let voices = window.speechSynthesis.getVoices();
+                let ultraClassicVoice =
+                    voices.find(v => /google uk english female|serena|martha|kate|hazel|samantha|victoria|google us english/i.test(v.name)) ||
+                    voices.find(v => v.lang && v.lang.toLowerCase().startsWith("en-gb")) ||
+                    voices.find(v => v.lang && v.lang.toLowerCase().startsWith("en-us")) ||
+                    voices[0];
+
+                if (ultraClassicVoice) {
+                    utterance.voice = ultraClassicVoice;
+                }
+
+                window.speechSynthesis.speak(utterance);
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            window.speechSynthesis.onvoiceschanged = function () {
+                window.speechSynthesis.getVoices();
+            };
+        }
+
+        window.addEventListener("DOMContentLoaded", () => {
+            applyCustomMediaSources();
+            runInitialCodeBoot();
+        });
+    </script>
+</body>
+</html>
